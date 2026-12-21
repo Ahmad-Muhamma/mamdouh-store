@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>لوحة التحكم — متجر ممدوح (عينة عرض)</title>
+<meta name="description" content="لوحة تحكم شكلية للعرض فقط: الطلبات والمخزون وحالة الشحن. عينة تجريبية.">
+<meta name="theme-color" content="#171310">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23171310'/%3E%3Ctext x='32' y='46' font-family='Georgia,serif' font-size='34' fill='%23f6efe6' text-anchor='middle'%3E%D9%85%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/css/fonts-v2.css">
+<link rel="stylesheet" href="assets/css/store-v3.css">
+<link rel="stylesheet" href="assets/css/dash-v3.css">
+</head>
+<body class="dash">
+
+<div class="ribbon" role="note">
+  <span class="ribbon__badge">عينة</span>
+  <span>عينة تجريبية مجانية — لوحة شكلية للعرض بس</span>
+</div>
+
+<header class="header">
+  <div class="header__inner">
+    <a class="brand" href="index.html" aria-label="متجر ممدوح — الصفحة الرئيسية">
+      <span class="brand__mark" aria-hidden="true">م</span>
+      <span class="brand__text">
+        <span class="brand__name">متجر ممدوح</span>
+        <span class="brand__tag">لوحة التحكم — عرض</span>
+      </span>
+    </a>
+    <a class="btn btn--outline btn--sm" href="index.html">رجوع للمتجر</a>
+  </div>
+</header>
+
+<main class="dash__main">
+  <div class="wrap">
+
+    <div class="dash__head">
+      <div>
+        <p class="eyebrow">نظرة عامة</p>
+        <h1 class="dash__title">النهاردة في المتجر</h1>
+      </div>
+      <p class="dash__date">السبت 19 ديسمبر 2026</p>
+    </div>
+
+    <div class="kpis">
+      <div class="kpi">
+        <span class="kpi__label">طلبات النهاردة</span>
+        <span class="kpi__value">12</span>
+        <span class="kpi__delta kpi__delta--up">+3 عن إمبارح</span>
+      </div>
+      <div class="kpi">
+        <span class="kpi__label">قيد الشحن</span>
+        <span class="kpi__value">8</span>
+        <span class="kpi__delta">متوسط التسليم 3 أيام</span>
+      </div>
+      <div class="kpi">
+        <span class="kpi__label">تم التسليم</span>
+        <span class="kpi__value">34</span>
+        <span class="kpi__delta">آخر 7 أيام</span>
+      </div>
+      <div class="kpi kpi--dark">
+        <span class="kpi__label">إجمالي المبيعات</span>
+        <span class="kpi__value">48,300 <small>جنيه</small></span>
+        <span class="kpi__delta">آخر 7 أيام</span>
+      </div>
+    </div>
+
+    <div class="dash__grid">
+
+      <section class="panel panel--wide">
+        <div class="panel__head">
+          <h2>آخر الطلبات</h2>
+          <span class="chip chip--soft">6 طلبات</span>
+        </div>
+
+        <div class="table" role="table" aria-label="آخر الطلبات">
+          <div class="table__row table__row--head" role="row">
+            <span role="columnheader">الطلب</span>
+            <span role="columnheader">العميل</span>
+            <span role="columnheader">القطعة</span>
+            <span role="columnheader">المقاس / اللون</span>
+            <span role="columnheader">الإجمالي</span>
+            <span role="columnheader">الحالة</span>
+          </div>
+
+          <div class="table__row" role="row">
+            <span data-label="الطلب">#1042</span>
+            <span data-label="العميل">سارة م.</span>
+            <span data-label="القطعة">فستان ساتان</span>
+            <span data-label="المقاس / اللون">M · أسود</span>
+            <span data-label="الإجمالي">1,290 جنيه</span>
+            <span data-label="الحالة"><span class="chip chip--new">جديد</span></span>
+          </div>
+
+          <div class="table__row" role="row">
+            <span data-label="الطلب">#1041</span>
+            <span data-label="العميل">محمد ع.</span>
+            <span data-label="القطعة">قميص رجالي</span>
+            <span data-label="المقاس / اللون">L · كحلي</span>
+            <span data-label="الإجمالي">650 جنيه</span>
+            <span data-label="الحالة"><span class="chip chip--ship">قيد الشحن</span></span>
+          </div>
+
+          <div class="table__row" role="row">
+            <span data-label="الطلب">#1040</span>
+            <span data-label="العميل">ندى ح.</span>
+            <span data-label="القطعة">بلوفر تريكو</span>
+            <span data-label="المقاس / اللون">S · بيج</span>
+            <span data-label="الإجمالي">850 جنيه</span>
+            <span data-label="الحالة"><span class="chip chip--ship">تم الشحن</span></span>
+          </div>
+
+          <div class="table__row" role="row">
+            <span data-label="الطلب">#1039</span>
+            <span data-label="العميل">كريم ف.</span>
+            <span data-label="القطعة">طقم كتان</span>
+            <span data-label="المقاس / اللون">XL · بيج</span>
+            <span data-label="الإجمالي">1,150 جنيه</span>
+            <span data-label="الحالة"><span class="chip chip--done">تم التسليم</span></span>
+          </div>
+
+          <div class="table__row" role="row">
+            <span data-label="الطلب">#1038</span>
+            <span data-label="العميل">هبة س.</span>
+            <span data-label="القطعة">صندل كعب</span>
+            <span data-label="المقاس / اللون">38 · أسود</span>
+            <span data-label="الإجمالي">980 جنيه</span>
+            <span data-label="الحالة"><span class="chip chip--done">تم التسليم</span></span>
+          </div>
+
+          <div class="table__row" role="row">
+            <span data-label="الطلب">#1037</span>
+            <span data-label="العميل">عمر ط.</span>
+            <span data-label="القطعة">شنطة جلد</span>
+            <span data-label="المقاس / اللون">مقاس واحد · بني</span>
+            <span data-label="الإجمالي">1,450 جنيه</span>
+            <span data-label="الحالة"><span class="chip chip--off">ملغي</span></span>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel">
+        <div class="panel__head">
+          <h2>حالة الشحن</h2>
+        </div>
+        <ul class="bars">
+          <li>
+            <span class="bars__row"><span>قيد التجهيز</span><b>5</b></span>
+            <span class="bars__track"><i style="width:12%"></i></span>
+          </li>
+          <li>
+            <span class="bars__row"><span>تم الشحن</span><b>8</b></span>
+            <span class="bars__track"><i style="width:19%"></i></span>
+          </li>
+          <li>
+            <span class="bars__row"><span>تم التسليم</span><b>34</b></span>
+            <span class="bars__track"><i style="width:81%"></i></span>
+          </li>
+        </ul>
+        <p class="panel__note">أرقام الشهر — بيانات تجريبية.</p>
+      </section>
+
+      <section class="panel">
+        <div class="panel__head">
+          <h2>المخزون</h2>
+          <span class="chip chip--warn">3 أصناف قربت تخلص</span>
+        </div>
+        <ul class="stock">
+          <li><span class="stock__name">فستان ساتان</span><span class="stock__qty">12</span><span class="stock__tag stock__tag--ok">متاح</span></li>
+          <li><span class="stock__name">تيشيرت قطن</span><span class="stock__qty">4</span><span class="stock__tag stock__tag--low">منخفض</span></li>
+          <li><span class="stock__name">قميص رجالي</span><span class="stock__qty">18</span><span class="stock__tag stock__tag--ok">متاح</span></li>
+          <li><span class="stock__name">بلوفر تريكو</span><span class="stock__qty">9</span><span class="stock__tag stock__tag--ok">متاح</span></li>
+          <li><span class="stock__name">طقم كتان</span><span class="stock__qty">3</span><span class="stock__tag stock__tag--low">منخفض</span></li>
+          <li><span class="stock__name">شنطة جلد</span><span class="stock__qty">7</span><span class="stock__tag stock__tag--ok">متاح</span></li>
+          <li><span class="stock__name">صندل كعب</span><span class="stock__qty">2</span><span class="stock__tag stock__tag--low">منخفض</span></li>
+        </ul>
+      </section>
+
+    </div>
+
+    <div class="dash__notice">
+      <strong>لوحة للعرض بس.</strong>
+      الأرقام والأسماء والطلبات هنا تجريبية، واللوحة مش متوصلة بأي نظام ومفيش فيها تعديل ولا حفظ.
+      في النسخة الكاملة بتتوصل بالطلبات والمخزون وحالة الشحن الحقيقية.
+    </div>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__legal">
+    <p class="footer__demo">الموقع ده <strong>نموذج عرض تجريبي (Demo)</strong> للعرض بس. المنتجات والأسعار والكلام والصور كلها تجريبية، ومفيش متجر حقيقي ولا طلبات ولا مدفوعات بتتنفذ.</p>
+    <p class="footer__copy">© 2026 متجر ممدوح — كل الحقوق محفوظة.</p>
+  </div>
+</footer>
+
+</body>
+</html>
